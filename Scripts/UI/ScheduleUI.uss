@@ -1,0 +1,174 @@
+#ScreenWrapper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(25, 15, 8, 0.85); /* 따뜻한 가죽/그을린 느낌의 어두운 갈색 반투명 오버레이 */
+}
+
+.schedule-container {
+    width: 1200px;
+    height: 720px;
+    background-color: #F7F1E3; /* 양장 양피지(Parchment) 색상 */
+    border-radius: 8px;
+    border-width: 6px;
+    border-color: #8C6239; /* 가죽/나무 프레임 */
+    padding: 25px;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(35, 20, 10, 0.7);
+}
+
+.header-text {
+    font-size: 26px;
+    -unity-font-style: bold;
+    font-family: Georgia, serif;
+    color: #4A3000; /* 깊은 고동색 잉크 */
+    border-bottom-width: 2px;
+    border-bottom-color: #D4AF37; /* 고풍스러운 골드 구분선 */
+    padding-bottom: 5px;
+    flex-grow: 1;
+}
+
+/* 학생 목록 패널 (양피지 내부 인덴트) */
+#StudentPanel {
+    width: 160px;
+    background-color: #EFE8D4;
+    border-width: 1px;
+    border-color: #D3C29D;
+    border-radius: 4px;
+}
+
+.student-button {
+    height: 35px;
+    margin-bottom: 5px;
+    background-color: #5C4023; /* 가죽/나무 보드 단추 */
+    color: #F7F1E3; /* 양피지 텍스트 */
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #D4AF37; /* 클래식 골드 테두리 */
+    font-size: 12px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.student-button:hover {
+    background-color: #8C6239;
+}
+
+.selected-student {
+    background-color: #B38600; /* 황금빛 가죽 선택 상태 */
+    border-color: #FFF2CC;
+    -unity-font-style: bold;
+}
+
+/* 시간표 그리드 */
+.grid-cell {
+    width: 95px; 
+    height: 80px;
+    margin: 1px;
+    background-color: #FCF9F2; /* 연한 양피지 칸 */
+    border-width: 1px;
+    border-color: #EADEC9;
+    justify-content: center;
+    align-items: center;
+    color: #7D6B58; /* 부드러운 잉크색 */
+    font-size: 12px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.grid-cell:hover {
+    background-color: #EFE8D4;
+}
+
+.meal-cell {
+    width: 95px; 
+    height: 80px;
+    margin: 1px;
+    background-color: #CFC5B8; /* 조금 더 어두운 톤 */
+    border-width: 1px;
+    border-color: #B5A896;
+    justify-content: center;
+    align-items: center;
+    color: #7D6B58; /* 어두운 브라운/회색 텍스트 */
+    font-size: 12px;
+    font-family: Georgia, serif;
+    -unity-font-style: bold;
+    cursor: arrow;
+}
+
+.meal-cell:hover {
+    background-color: #CFC5B8; /* 호버 시에도 색상 유지 */
+}
+
+.filled-cell {
+    background-color: #D5E8D4; /* 수업이 가득 찬 녹색 피지 */
+    color: #274E13; /* 에메랄드 그린 글자 */
+    -unity-font-style: bold;
+    border-color: #A3C9A8;
+}
+
+.day-header {
+    width: 95px;
+    margin: 1px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    font-family: Georgia, serif;
+    color: #8C6239; /* 청동빛 요일 텍스트 */
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.time-label {
+    width: 80px;
+    height: 80px;
+    margin: 1px;
+    -unity-text-align: middle-right;
+    padding-right: 15px;
+    color: #5C4023; /* 가죽 갈색 시간 레이블 */
+    font-size: 12px;
+    font-family: Georgia, serif;
+    -unity-font-style: bold;
+}
+
+/* 수업 목록 패널 */
+#LessonPanel {
+    width: 180px;
+    background-color: #EFE8D4;
+    border-width: 1px;
+    border-color: #D3C29D;
+    border-radius: 4px;
+}
+
+.lesson-item {
+    height: 40px;
+    margin-bottom: 5px;
+    background-color: #5C4023; /* 고풍스러운 나무 질감 버튼 */
+    color: #F7F1E3;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #D4AF37;
+    font-size: 12px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.lesson-item:hover {
+    background-color: #8C6239;
+}
+
+.selected-lesson {
+    background-color: #B38600; /* 황금빛 선택 상태 */
+    border-color: #FFF2CC;
+    -unity-font-style: bold;
+}
+
+/* 스크롤바 완전 제거 */
+#GridContent Scroller {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
